@@ -1,0 +1,21 @@
+# Node
+node_modules/
+npm-debug.log
+
+# Next.js
+.next/
+out/
+
+# Python
+__pycache__/
+*.pyc
+
+# Env
+.env
+.env.local
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
